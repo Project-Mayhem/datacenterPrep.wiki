@@ -1,3 +1,11 @@
+# Purpose
+
+Purpose of this write-up is to enumerate local disk partitioning scheme to best fit lightweight OS principally for Docker execution:
+
+
+
+# Notes:
+
 Find all of the physical disks on the system
 `fdisk -l | grep sd*`
 
@@ -8,6 +16,3 @@ lvscan
 Display filesystem type for unknown partition
 `file -s /dev/sd*`
 
-Local install of an rpm on centos
-Allows for dependency resolution along with installing the desired package.
-`yum localinstall <filename>.rpm`
