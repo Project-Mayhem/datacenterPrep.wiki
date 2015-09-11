@@ -13,3 +13,6 @@ File contents reads...
 BOOTPROTO=dhcp
 ONBOOT=yes'
 
+## Network Help
+http://www.ipaddressguide.com/cidr - network IP calculator
+
