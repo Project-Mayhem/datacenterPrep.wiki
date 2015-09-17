@@ -25,5 +25,5 @@ http://stackoverflow.com/questions/24729024/centos-7-open-firewall-port
 
 In the case of the Saltstack Master:
 
-    `%sudo firewall-cmd --zone=public --add-port=4505-4506/tcp --permanent
-    %sudo firewall-cmd --reload`
+    %sudo firewall-cmd --zone=public --add-port=4505-4506/tcp --permanent
+    %sudo firewall-cmd --reload
