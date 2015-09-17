@@ -1,4 +1,15 @@
 # Notes on software package installation
+## Adding Yum Repos to Centos
+http://www.rackspace.com/knowledge_center/article/install-epel-and-additional-repositories-on-centos-and-red-hat
+
+### Install EPEL Repo (Extra Packages for Enterprise Linux)
+`sudo yum install epel-release`
+
+### Import the REPO key if needed
+Repo keys are found under /etc/pki/rpm-gpg.  You can add a new key if needed using the following command:
+`sudo rpm --import <KEY>`
+Repos usually require gpgckecking and so will fail an install if its respective key has not been imported.
+
 
 ## Local use of YUM
 
