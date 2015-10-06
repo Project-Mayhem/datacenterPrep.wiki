@@ -1,4 +1,14 @@
 http://thomason.io/automating-application-deployments-across-clouds-with-salt-and-docker/
+# Minion management
+## Listing minion inventory
+`salt-key -L`
+
+## Accepting a new minion
+`salt-key -a <host pattern>` or
+`salt-key -A` to accept all minions
+
+## Delete a minion
+`salt-key -d <host pattern>`
 
 # Remote Execution Commands
 ## Add User
