@@ -1,1 +1,10 @@
 http://thomason.io/automating-application-deployments-across-clouds-with-salt-and-docker/
+
+# Remote Execution Commands
+## Add User
+Ok, ok, go get an LDAP or something.  
+`%salt '*' cmd.run 'useradd <username> -G <secondary group>'`
+
+## Change Password
+Of course, we are sending the password across the wire - this is bad in the sense we can detect it in the process table when the command executes, but it is encrypted during transport via 0MQ.
+`%salt '*' cmd.run 'echo "newPass\nnewpass" | passwd <username>'`
