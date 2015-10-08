@@ -14,6 +14,8 @@ http://thomason.io/automating-application-deployments-across-clouds-with-salt-an
 ## Check minion
 Run a cmd from the status Salt module to get some feedback from a minion
 `sudo salt '*' status.procs`
+## Get services running on minions
+`sudo salt '*' service.get_all`
 
 # Remote Execution Commands
 ## Add User
