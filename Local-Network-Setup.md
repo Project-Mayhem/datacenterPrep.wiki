@@ -5,13 +5,16 @@ Address space??
 Private scheme?  IPV4 vs IPv6?  Any OpenStack consequences?  Any Regional consequences?
 
 ## DHCP
-
+### Config
 '/etc/sysconfig/network-scripts/ifcfg-enxx'
 
 File contents reads...
 'DEVICE=ethX
 BOOTPROTO=dhcp
 ONBOOT=yes'
+
+### Refresh IP lease
+`%sudo dhclient -r` followed by `%sudo dhclient`
 
 ## Network Help
 http://www.ipaddressguide.com/cidr - network IP calculator
