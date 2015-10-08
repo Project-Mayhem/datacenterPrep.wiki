@@ -10,6 +10,11 @@ http://thomason.io/automating-application-deployments-across-clouds-with-salt-an
 ## Delete a minion
 `salt-key -d <host pattern>`
 
+# Status of minions
+## Check minion
+Run a cmd from the status Salt module to get some feedback from a minion
+`sudo salt '*' status.procs`
+
 # Remote Execution Commands
 ## Add User
 Ok, ok, go get an LDAP or something.  
@@ -18,3 +23,8 @@ Ok, ok, go get an LDAP or something.
 ## Change Password
 Of course, we are sending the password across the wire - this is bad in the sense we can detect it in the process table when the command executes, but it is encrypted during transport via 0MQ.
 `%salt '*' cmd.run 'echo "newPass\nnewpass" | passwd <username>'`
+
+# Salt States
+## Apply a Salt State
+`salt '*' state.apply <sls file name without the .sls>`
+
