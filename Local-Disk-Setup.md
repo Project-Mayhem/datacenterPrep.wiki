@@ -14,10 +14,10 @@ Systems with 64GB to 256GB of ram require a minimum of 16GB of swap space
 Systems with 256GB to 768GB of ram require a minimum of 32GB of swap space
 
 ### Monitoring swap
-`cat /proc/swaps
-swapon -s
-free -m
-top`
+`cat /proc/swaps`
+`swapon -s`
+`free -m`
+`top`
 
 http://www.cyberciti.biz/tips/linux-swap-space.html
 
