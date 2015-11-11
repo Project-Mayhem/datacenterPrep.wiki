@@ -12,3 +12,9 @@ On your host:
 * You must be running an X server (by default for centos, mac, etc.)
 
 `ssh -X <username>@<target>`
+
+# Git Setup
+https://help.github.com/articles/setting-your-username-in-git/
+
+# Git Branching
+https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches
